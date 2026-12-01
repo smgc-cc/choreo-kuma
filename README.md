@@ -2,12 +2,13 @@
 
 # Version
 
-2.5.12
+2.5.13
 
 # Releases
 
+### 🐞 Bug Fixes
+- #8070 fix: correct SNMPv3 session and username persistence (Thanks @PSBsrl)
+
 ### ⬆️ Security Fixes
-- #8187 fix: sandbox a dangerous library 
-- #8167 chore: Update dependencies 
-
-
+- #8293 #8226 #8201 chore: Update dependencies 
+- [Docker] Update Chromium to reject the eMudhra cert (Mainly affected real browser monitors)
